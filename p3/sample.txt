@@ -1,0 +1,17 @@
+(filename, label, predicted_label) = 
+[
+    ['3_478.png', 'rabbit', 'rabbit'], 
+    ['8_463.png', 'porcupine', 'camel'], 
+    ['41_477.png', 'girl', 'willow_tree'], 
+    ['12_461.png', 'skyscraper', 'skyscraper'], 
+    ['35_460.png', 'boy', 'willow_tree'], 
+    ['21_467.png', 'wardrobe', 'willow_tree'], 
+    ['23_464.png', 'pine_tree', 'willow_tree'], 
+    ['25_499.png', 'wolf', 'wolf'], 
+    ['12_465.png', 'skyscraper', 'skyscraper'], 
+    ['34_498.png', 'castle', 'castle']
+]
+
+Final Accuracy = 0.5644
+
+CLIP model = "openai/clip-vit-base-patch32"
